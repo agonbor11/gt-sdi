@@ -2,7 +2,7 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
-//Date        : Thu Apr 30 11:05:36 2026
+//Date        : Thu Apr 30 12:33:18 2026
 //Host        : ES-6Q8NNH4-UB running 64-bit Ubuntu 24.04.4 LTS
 //Command     : generate_target gt_wrapper.bd
 //Design      : gt_wrapper
@@ -77,7 +77,7 @@ module gt_wrapper
   output intf_0_qpll1outclk_out_0;
   output intf_0_qpll1outrefclk_out_0;
   input intf_0_rx_axi4s_aclk_0;
-  output [39:0]intf_0_rx_axi4s_ch0_0_tdata;
+  output [19:0]intf_0_rx_axi4s_ch0_0_tdata;
   input intf_0_rx_axi4s_ch0_0_tready;
   output [31:0]intf_0_rx_axi4s_ch0_0_tuser;
   output intf_0_rx_axi4s_ch0_0_tvalid;
@@ -96,7 +96,7 @@ module gt_wrapper
   input intf_0_stat_sb_tx_0_tready;
   output intf_0_stat_sb_tx_0_tvalid;
   input intf_0_tx_axi4s_aclk_0;
-  input [39:0]intf_0_tx_axi4s_ch0_0_tdata;
+  input [19:0]intf_0_tx_axi4s_ch0_0_tdata;
   output intf_0_tx_axi4s_ch0_0_tready;
   input [31:0]intf_0_tx_axi4s_ch0_0_tuser;
   input intf_0_tx_axi4s_ch0_0_tvalid;
@@ -127,7 +127,7 @@ module gt_wrapper
   wire intf_0_qpll1outclk_out_0;
   wire intf_0_qpll1outrefclk_out_0;
   wire intf_0_rx_axi4s_aclk_0;
-  wire [39:0]intf_0_rx_axi4s_ch0_0_tdata;
+  wire [19:0]intf_0_rx_axi4s_ch0_0_tdata;
   wire intf_0_rx_axi4s_ch0_0_tready;
   wire [31:0]intf_0_rx_axi4s_ch0_0_tuser;
   wire intf_0_rx_axi4s_ch0_0_tvalid;
@@ -146,7 +146,7 @@ module gt_wrapper
   wire intf_0_stat_sb_tx_0_tready;
   wire intf_0_stat_sb_tx_0_tvalid;
   wire intf_0_tx_axi4s_aclk_0;
-  wire [39:0]intf_0_tx_axi4s_ch0_0_tdata;
+  wire [19:0]intf_0_tx_axi4s_ch0_0_tdata;
   wire intf_0_tx_axi4s_ch0_0_tready;
   wire [31:0]intf_0_tx_axi4s_ch0_0_tuser;
   wire intf_0_tx_axi4s_ch0_0_tvalid;

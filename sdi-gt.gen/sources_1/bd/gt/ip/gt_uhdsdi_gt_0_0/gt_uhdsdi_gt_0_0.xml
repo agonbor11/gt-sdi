@@ -847,7 +847,7 @@
       <spirit:parameters>
         <spirit:parameter>
           <spirit:name>TDATA_NUM_BYTES</spirit:name>
-          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.TDATA_NUM_BYTES">5</spirit:value>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.TDATA_NUM_BYTES">2</spirit:value>
           <spirit:vendorExtensions>
             <xilinx:parameterInfo>
               <xilinx:parameterUsage>none</xilinx:parameterUsage>
@@ -1667,7 +1667,7 @@
       <spirit:parameters>
         <spirit:parameter>
           <spirit:name>TDATA_NUM_BYTES</spirit:name>
-          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_CH0.TDATA_NUM_BYTES">5</spirit:value>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_CH0.TDATA_NUM_BYTES">2</spirit:value>
           <spirit:vendorExtensions>
             <xilinx:parameterInfo>
               <xilinx:parameterUsage>none</xilinx:parameterUsage>
@@ -7146,11 +7146,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Thu Apr 30 09:05:02 UTC 2026</spirit:value>
+            <spirit:value>Thu Apr 30 09:05:16 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:1b59db56</spirit:value>
+            <spirit:value>9:f1ba3048</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -8012,7 +8012,7 @@
         <spirit:wire>
           <spirit:direction>in</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_0&apos;)) - 1)">39</spirit:left>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_0&apos;)) - 1)">19</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -8256,7 +8256,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_0&apos;)) - 1)">39</spirit:left>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_0&apos;)) - 1)">19</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -8554,7 +8554,7 @@
         <spirit:wire>
           <spirit:direction>in</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_1&apos;)) - 1)">39</spirit:left>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_1&apos;)) - 1)">19</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -8910,7 +8910,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_1&apos;)) - 1)">39</spirit:left>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_1&apos;)) - 1)">19</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -9292,7 +9292,7 @@
         <spirit:wire>
           <spirit:direction>in</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_2&apos;)) - 1)">39</spirit:left>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_2&apos;)) - 1)">19</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -9648,7 +9648,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_2&apos;)) - 1)">39</spirit:left>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_2&apos;)) - 1)">19</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -10030,7 +10030,7 @@
         <spirit:wire>
           <spirit:direction>in</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_3&apos;)) - 1)">39</spirit:left>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_3&apos;)) - 1)">19</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -10386,7 +10386,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_3&apos;)) - 1)">39</spirit:left>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_3&apos;)) - 1)">19</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -11433,7 +11433,7 @@
       </spirit:modelParameter>
       <spirit:modelParameter spirit:dataType="string">
         <spirit:name>C_LINE_RATE</spirit:name>
-        <spirit:value spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_LINE_RATE" spirit:choiceRef="choice_list_a2487ad0">12G-SDI</spirit:value>
+        <spirit:value spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_LINE_RATE" spirit:choiceRef="choice_list_a2487ad0">3G-SDI</spirit:value>
       </spirit:modelParameter>
       <spirit:modelParameter spirit:dataType="boolean">
         <spirit:name>SupportLevel</spirit:name>
@@ -11463,49 +11463,49 @@
         <spirit:name>C_GT_TX_DATAWIDTH_INTF_0</spirit:name>
         <spirit:displayName>Link 0 GT TX Data Width (bits)</spirit:displayName>
         <spirit:description>Link 0 GT TX Data Width (bits)</spirit:description>
-        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_0" spirit:choiceRef="choice_list_30cd6b42">40</spirit:value>
+        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_0" spirit:choiceRef="choice_list_30cd6b42">20</spirit:value>
       </spirit:modelParameter>
       <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>C_GT_TX_DATAWIDTH_INTF_1</spirit:name>
         <spirit:displayName>Link 1 GT TX Data Width (bits)</spirit:displayName>
         <spirit:description>Link 1 GT TX Data Width (bits)</spirit:description>
-        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_1" spirit:choiceRef="choice_list_30cd6b42">40</spirit:value>
+        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_1" spirit:choiceRef="choice_list_30cd6b42">20</spirit:value>
       </spirit:modelParameter>
       <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>C_GT_TX_DATAWIDTH_INTF_2</spirit:name>
         <spirit:displayName>Link 2 GT TX Data Width (bits)</spirit:displayName>
         <spirit:description>Link 2 GT TX Data Width (bits)</spirit:description>
-        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_2" spirit:choiceRef="choice_list_30cd6b42">40</spirit:value>
+        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_2" spirit:choiceRef="choice_list_30cd6b42">20</spirit:value>
       </spirit:modelParameter>
       <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>C_GT_TX_DATAWIDTH_INTF_3</spirit:name>
         <spirit:displayName>Link 3 GT TX Data Width (bits)</spirit:displayName>
         <spirit:description>Link 3 GT TX Data Width (bits)</spirit:description>
-        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_3" spirit:choiceRef="choice_list_30cd6b42">40</spirit:value>
+        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_3" spirit:choiceRef="choice_list_30cd6b42">20</spirit:value>
       </spirit:modelParameter>
       <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>C_GT_RX_DATAWIDTH_INTF_0</spirit:name>
         <spirit:displayName>Link 0 GT RX Data Width (bits)</spirit:displayName>
         <spirit:description>Link 0 GT RX Data Width (bits)</spirit:description>
-        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_0" spirit:choiceRef="choice_list_30cd6b42">40</spirit:value>
+        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_0" spirit:choiceRef="choice_list_30cd6b42">20</spirit:value>
       </spirit:modelParameter>
       <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>C_GT_RX_DATAWIDTH_INTF_1</spirit:name>
         <spirit:displayName>Link 1 GT RX Data Width (bits)</spirit:displayName>
         <spirit:description>Link 1 GT RX Data Width (bits)</spirit:description>
-        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_1" spirit:choiceRef="choice_list_30cd6b42">40</spirit:value>
+        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_1" spirit:choiceRef="choice_list_30cd6b42">20</spirit:value>
       </spirit:modelParameter>
       <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>C_GT_RX_DATAWIDTH_INTF_2</spirit:name>
         <spirit:displayName>Link 2 GT RX Data Width (bits)</spirit:displayName>
         <spirit:description>Link 2 GT RX Data Width (bits)</spirit:description>
-        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_2" spirit:choiceRef="choice_list_30cd6b42">40</spirit:value>
+        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_2" spirit:choiceRef="choice_list_30cd6b42">20</spirit:value>
       </spirit:modelParameter>
       <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>C_GT_RX_DATAWIDTH_INTF_3</spirit:name>
         <spirit:displayName>Link 3 GT RX Data Width (bits)</spirit:displayName>
         <spirit:description>Link 3 GT RX Data Width (bits)</spirit:description>
-        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_3" spirit:choiceRef="choice_list_30cd6b42">40</spirit:value>
+        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_3" spirit:choiceRef="choice_list_30cd6b42">20</spirit:value>
       </spirit:modelParameter>
       <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>C_Tx_PLL_Selection_INTF_0</spirit:name>
@@ -11777,7 +11777,7 @@
     <spirit:parameter>
       <spirit:name>C_LINE_RATE</spirit:name>
       <spirit:displayName>Line Rate</spirit:displayName>
-      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.C_LINE_RATE" spirit:choiceRef="choice_list_5410ff4d" spirit:order="8">12G-SDI</spirit:value>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.C_LINE_RATE" spirit:choiceRef="choice_list_5410ff4d" spirit:order="8">3G-SDI</spirit:value>
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>C_DRP_CLK_FREQ</spirit:name>
@@ -11813,7 +11813,7 @@
     <spirit:parameter>
       <spirit:name>C_GT_TX_DATAWIDTH_INTF_0</spirit:name>
       <spirit:displayName>Link 0 GT TX Data Width (bits)</spirit:displayName>
-      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_0" spirit:choiceRef="choice_list_30cd6b42" spirit:order="12">40</spirit:value>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_0" spirit:choiceRef="choice_list_30cd6b42" spirit:order="12">20</spirit:value>
       <spirit:vendorExtensions>
         <xilinx:parameterInfo>
           <xilinx:enablement>
@@ -11825,7 +11825,7 @@
     <spirit:parameter>
       <spirit:name>C_GT_RX_DATAWIDTH_INTF_0</spirit:name>
       <spirit:displayName>Link 0 GT RX Data Width (bits)</spirit:displayName>
-      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_0" spirit:choiceRef="choice_list_30cd6b42" spirit:order="13">40</spirit:value>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_0" spirit:choiceRef="choice_list_30cd6b42" spirit:order="13">20</spirit:value>
       <spirit:vendorExtensions>
         <xilinx:parameterInfo>
           <xilinx:enablement>
@@ -11891,7 +11891,7 @@
     <spirit:parameter>
       <spirit:name>C_GT_TX_DATAWIDTH_INTF_1</spirit:name>
       <spirit:displayName>Link 1 GT TX Data Width (bits)</spirit:displayName>
-      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_1" spirit:choiceRef="choice_list_30cd6b42" spirit:order="22">40</spirit:value>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_1" spirit:choiceRef="choice_list_30cd6b42" spirit:order="22">20</spirit:value>
       <spirit:vendorExtensions>
         <xilinx:parameterInfo>
           <xilinx:enablement>
@@ -11903,7 +11903,7 @@
     <spirit:parameter>
       <spirit:name>C_GT_RX_DATAWIDTH_INTF_1</spirit:name>
       <spirit:displayName>Link 1 GT RX Data Width (bits)</spirit:displayName>
-      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_1" spirit:choiceRef="choice_list_30cd6b42" spirit:order="23">40</spirit:value>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_1" spirit:choiceRef="choice_list_30cd6b42" spirit:order="23">20</spirit:value>
       <spirit:vendorExtensions>
         <xilinx:parameterInfo>
           <xilinx:enablement>
@@ -11935,7 +11935,7 @@
     <spirit:parameter>
       <spirit:name>C_GT_TX_DATAWIDTH_INTF_2</spirit:name>
       <spirit:displayName>Link 2 GT TX Data Width (bits)</spirit:displayName>
-      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_2" spirit:choiceRef="choice_list_30cd6b42" spirit:order="28">40</spirit:value>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_2" spirit:choiceRef="choice_list_30cd6b42" spirit:order="28">20</spirit:value>
       <spirit:vendorExtensions>
         <xilinx:parameterInfo>
           <xilinx:enablement>
@@ -11947,7 +11947,7 @@
     <spirit:parameter>
       <spirit:name>C_GT_RX_DATAWIDTH_INTF_2</spirit:name>
       <spirit:displayName>Link 2 GT RX Data Width (bits)</spirit:displayName>
-      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_2" spirit:choiceRef="choice_list_30cd6b42" spirit:order="29">40</spirit:value>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_2" spirit:choiceRef="choice_list_30cd6b42" spirit:order="29">20</spirit:value>
       <spirit:vendorExtensions>
         <xilinx:parameterInfo>
           <xilinx:enablement>
@@ -11989,7 +11989,7 @@
     <spirit:parameter>
       <spirit:name>C_GT_TX_DATAWIDTH_INTF_3</spirit:name>
       <spirit:displayName>Link 3 GT TX Data Width (bits)</spirit:displayName>
-      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_3" spirit:choiceRef="choice_list_30cd6b42" spirit:order="36">40</spirit:value>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_TX_DATAWIDTH_INTF_3" spirit:choiceRef="choice_list_30cd6b42" spirit:order="36">20</spirit:value>
       <spirit:vendorExtensions>
         <xilinx:parameterInfo>
           <xilinx:enablement>
@@ -12001,7 +12001,7 @@
     <spirit:parameter>
       <spirit:name>C_GT_RX_DATAWIDTH_INTF_3</spirit:name>
       <spirit:displayName>Link 3 GT RX Data Width (bits)</spirit:displayName>
-      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_3" spirit:choiceRef="choice_list_30cd6b42" spirit:order="37">40</spirit:value>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_GT_RX_DATAWIDTH_INTF_3" spirit:choiceRef="choice_list_30cd6b42" spirit:order="37">20</spirit:value>
       <spirit:vendorExtensions>
         <xilinx:parameterInfo>
           <xilinx:enablement>
@@ -12029,8 +12029,8 @@
       </xilinx:xpmLibraries>
       <xilinx:coreRevision>3</xilinx:coreRevision>
       <xilinx:configElementInfos>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_RX.CLK_DOMAIN" xilinx:valueSource="default_prop" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_RX.FREQ_HZ" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_RX.CLK_DOMAIN" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_RX.FREQ_HZ" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_RX.HAS_TKEEP" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_RX.HAS_TLAST" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_RX.HAS_TREADY" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
@@ -12041,8 +12041,8 @@
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_RX.TDEST_WIDTH" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_RX.TID_WIDTH" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_RX.TUSER_WIDTH" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_TX.CLK_DOMAIN" xilinx:valueSource="default_prop" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_TX.FREQ_HZ" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_TX.CLK_DOMAIN" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_TX.FREQ_HZ" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_TX.HAS_TKEEP" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_TX.HAS_TLAST" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_CTRL_SB_TX.HAS_TREADY" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
@@ -12063,12 +12063,12 @@
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_ACLK.ASSOCIATED_BUSIF" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_ACLK.ASSOCIATED_PORT" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_ACLK.ASSOCIATED_RESET" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_ACLK.CLK_DOMAIN" xilinx:valueSource="default_prop" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_ACLK.CLK_DOMAIN" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_ACLK.FREQ_HZ" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_ACLK.FREQ_TOLERANCE_HZ" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_ACLK.PHASE" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_CH0.CLK_DOMAIN" xilinx:valueSource="default_prop" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_CH0.FREQ_HZ" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_CH0.CLK_DOMAIN" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_CH0.FREQ_HZ" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_CH0.HAS_TKEEP" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_CH0.HAS_TLAST" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_RX_AXI4S_CH0.HAS_TREADY" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
@@ -12083,7 +12083,7 @@
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_RX_CLK.ASSOCIATED_BUSIF" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_RX_CLK.ASSOCIATED_PORT" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_RX_CLK.ASSOCIATED_RESET" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_RX_CLK.CLK_DOMAIN" xilinx:valueSource="default_prop" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_RX_CLK.CLK_DOMAIN" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_RX_CLK.FREQ_HZ" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_RX_CLK.FREQ_TOLERANCE_HZ" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_RX_CLK.PHASE" xilinx:valuePermission="bd"/>
@@ -12091,13 +12091,13 @@
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_TX_CLK.ASSOCIATED_BUSIF" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_TX_CLK.ASSOCIATED_PORT" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_TX_CLK.ASSOCIATED_RESET" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_TX_CLK.CLK_DOMAIN" xilinx:valueSource="default_prop" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_TX_CLK.CLK_DOMAIN" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_TX_CLK.FREQ_HZ" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_TX_CLK.FREQ_TOLERANCE_HZ" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_TX_CLK.PHASE" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_SB_TX_RST.POLARITY" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_RX.CLK_DOMAIN" xilinx:valueSource="default_prop" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_RX.FREQ_HZ" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_RX.CLK_DOMAIN" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_RX.FREQ_HZ" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_RX.HAS_TKEEP" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_RX.HAS_TLAST" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_RX.HAS_TREADY" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
@@ -12108,8 +12108,8 @@
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_RX.TDEST_WIDTH" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_RX.TID_WIDTH" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_RX.TUSER_WIDTH" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_TX.CLK_DOMAIN" xilinx:valueSource="default_prop" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_TX.FREQ_HZ" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_TX.CLK_DOMAIN" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_TX.FREQ_HZ" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_TX.HAS_TKEEP" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_TX.HAS_TLAST" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_STAT_SB_TX.HAS_TREADY" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
@@ -12130,23 +12130,24 @@
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_ACLK.ASSOCIATED_BUSIF" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_ACLK.ASSOCIATED_PORT" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_ACLK.ASSOCIATED_RESET" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_ACLK.CLK_DOMAIN" xilinx:valueSource="default_prop" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_ACLK.CLK_DOMAIN" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_ACLK.FREQ_HZ" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_ACLK.FREQ_TOLERANCE_HZ" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_ACLK.PHASE" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.CLK_DOMAIN" xilinx:valueSource="default_prop" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.FREQ_HZ" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.CLK_DOMAIN" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.FREQ_HZ" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.HAS_TKEEP" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.HAS_TLAST" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.HAS_TREADY" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.HAS_TSTRB" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.LAYERED_METADATA" xilinx:valueSource="user_prop" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.PHASE" xilinx:valuePermission="bd"/>
-        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.TDATA_NUM_BYTES" xilinx:valueSource="user_prop" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.TDATA_NUM_BYTES" xilinx:valueSource="auto" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.TDEST_WIDTH" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.TID_WIDTH" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_CH0.TUSER_WIDTH" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
         <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.INTF_0_TX_AXI4S_RST.POLARITY" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="PARAM_VALUE.C_LINE_RATE" xilinx:valueSource="user"/>
       </xilinx:configElementInfos>
     </xilinx:coreExtensions>
     <xilinx:packagingInfo>

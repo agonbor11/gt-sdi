@@ -1,0 +1,27 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Apr 30 12:35:11 2026
+# Process ID         : 90775
+# Current directory  : /home/usuario/Escritorio/Project/AURORA/sdi-gt
+# Command line       : vivado sdi-gt.xpr
+# Log file           : /home/usuario/Escritorio/Project/AURORA/sdi-gt/vivado.log
+# Journal file       : /home/usuario/Escritorio/Project/AURORA/sdi-gt/vivado.jou
+# Running On         : ES-6Q8NNH4-UB
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 265U
+# CPU Frequency      : 3617.180 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 14
+# Host memory        : 33076 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41666 MB
+# Available Virtual  : 32099 MB
+#-----------------------------------------------------------
+start_gui
+open_project sdi-gt.xpr
+update_compile_order -fileset sources_1
+open_bd_design {/home/usuario/Escritorio/Project/AURORA/sdi-gt/sdi-gt.srcs/sources_1/bd/gt/gt.bd}

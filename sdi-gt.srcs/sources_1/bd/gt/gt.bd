@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0xA0929D3E29EA83F9",
+      "boundary_crc": "0x83F9035E06D3CF0B",
       "device": "xcku15p-ffve1517-2-i",
       "gen_directory": "../../../../sdi-gt.gen/sources_1/bd/gt",
       "name": "gt",
@@ -197,7 +197,7 @@
             "value_src": "default"
           },
           "TDATA_NUM_BYTES": {
-            "value": "5",
+            "value": "2",
             "value_src": "auto_prop"
           },
           "TDEST_WIDTH": {
@@ -223,7 +223,7 @@
           "TDATA": {
             "physical_name": "intf_0_rx_axi4s_ch0_0_tdata",
             "direction": "O",
-            "left": "39",
+            "left": "19",
             "right": "0"
           },
           "TREADY": {
@@ -460,7 +460,7 @@
           "TDATA": {
             "physical_name": "intf_0_tx_axi4s_ch0_0_tdata",
             "direction": "I",
-            "left": "39",
+            "left": "19",
             "right": "0"
           },
           "TREADY": {
@@ -796,7 +796,12 @@
         "xci_name": "gt_uhdsdi_gt_0_0",
         "xci_path": "ip/gt_uhdsdi_gt_0_0/gt_uhdsdi_gt_0_0.xci",
         "inst_hier_path": "uhdsdi_gt_0",
-        "has_run_ip_tcl": "true"
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "C_LINE_RATE": {
+            "value": "3G-SDI"
+          }
+        }
       }
     },
     "interface_nets": {

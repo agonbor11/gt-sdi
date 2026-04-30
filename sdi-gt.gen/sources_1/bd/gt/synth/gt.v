@@ -2,7 +2,7 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
-//Date        : Thu Apr 30 11:05:36 2026
+//Date        : Thu Apr 30 12:33:18 2026
 //Host        : ES-6Q8NNH4-UB running 64-bit Ubuntu 24.04.4 LTS
 //Command     : generate_target gt.bd
 //Design      : gt
@@ -78,7 +78,7 @@ module gt
   output intf_0_qpll1outclk_out_0;
   output intf_0_qpll1outrefclk_out_0;
   (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.INTF_0_RX_AXI4S_ACLK_0 CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.INTF_0_RX_AXI4S_ACLK_0, ASSOCIATED_BUSIF intf_0_rx_axi4s_ch0_0, ASSOCIATED_RESET intf_0_rx_axi4s_rst_0, CLK_DOMAIN gt_intf_0_rx_axi4s_aclk_0, FREQ_HZ 297000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) input intf_0_rx_axi4s_aclk_0;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 intf_0_rx_axi4s_ch0_0 TDATA" *) (* X_INTERFACE_MODE = "Master" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME intf_0_rx_axi4s_ch0_0, CLK_DOMAIN gt_intf_0_rx_axi4s_aclk_0, FREQ_HZ 297000000, HAS_TKEEP 0, HAS_TLAST 0, HAS_TREADY 1, HAS_TSTRB 0, INSERT_VIP 0, LAYERED_METADATA undef, PHASE 0.0, TDATA_NUM_BYTES 5, TDEST_WIDTH 0, TID_WIDTH 0, TUSER_WIDTH 32" *) output [39:0]intf_0_rx_axi4s_ch0_0_tdata;
+  (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 intf_0_rx_axi4s_ch0_0 TDATA" *) (* X_INTERFACE_MODE = "Master" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME intf_0_rx_axi4s_ch0_0, CLK_DOMAIN gt_intf_0_rx_axi4s_aclk_0, FREQ_HZ 297000000, HAS_TKEEP 0, HAS_TLAST 0, HAS_TREADY 1, HAS_TSTRB 0, INSERT_VIP 0, LAYERED_METADATA undef, PHASE 0.0, TDATA_NUM_BYTES 2, TDEST_WIDTH 0, TID_WIDTH 0, TUSER_WIDTH 32" *) output [19:0]intf_0_rx_axi4s_ch0_0_tdata;
   (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 intf_0_rx_axi4s_ch0_0 TREADY" *) input intf_0_rx_axi4s_ch0_0_tready;
   (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 intf_0_rx_axi4s_ch0_0 TUSER" *) output [31:0]intf_0_rx_axi4s_ch0_0_tuser;
   (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 intf_0_rx_axi4s_ch0_0 TVALID" *) output intf_0_rx_axi4s_ch0_0_tvalid;
@@ -97,7 +97,7 @@ module gt
   (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 intf_0_stat_sb_tx_0 TREADY" *) input intf_0_stat_sb_tx_0_tready;
   (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 intf_0_stat_sb_tx_0 TVALID" *) output intf_0_stat_sb_tx_0_tvalid;
   (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.INTF_0_TX_AXI4S_ACLK_0 CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.INTF_0_TX_AXI4S_ACLK_0, ASSOCIATED_BUSIF intf_0_tx_axi4s_ch0_0, ASSOCIATED_RESET intf_0_tx_axi4s_rst_0, CLK_DOMAIN gt_intf_0_tx_axi4s_aclk_0, FREQ_HZ 297000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) input intf_0_tx_axi4s_aclk_0;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 intf_0_tx_axi4s_ch0_0 TDATA" *) (* X_INTERFACE_MODE = "Slave" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME intf_0_tx_axi4s_ch0_0, CLK_DOMAIN gt_intf_0_tx_axi4s_aclk_0, FREQ_HZ 297000000, HAS_TKEEP 0, HAS_TLAST 0, HAS_TREADY 1, HAS_TSTRB 0, INSERT_VIP 0, LAYERED_METADATA undef, PHASE 0.0, TDATA_NUM_BYTES 5, TDEST_WIDTH 0, TID_WIDTH 0, TUSER_WIDTH 32" *) input [39:0]intf_0_tx_axi4s_ch0_0_tdata;
+  (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 intf_0_tx_axi4s_ch0_0 TDATA" *) (* X_INTERFACE_MODE = "Slave" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME intf_0_tx_axi4s_ch0_0, CLK_DOMAIN gt_intf_0_tx_axi4s_aclk_0, FREQ_HZ 297000000, HAS_TKEEP 0, HAS_TLAST 0, HAS_TREADY 1, HAS_TSTRB 0, INSERT_VIP 0, LAYERED_METADATA undef, PHASE 0.0, TDATA_NUM_BYTES 5, TDEST_WIDTH 0, TID_WIDTH 0, TUSER_WIDTH 32" *) input [19:0]intf_0_tx_axi4s_ch0_0_tdata;
   (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 intf_0_tx_axi4s_ch0_0 TREADY" *) output intf_0_tx_axi4s_ch0_0_tready;
   (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 intf_0_tx_axi4s_ch0_0 TUSER" *) input [31:0]intf_0_tx_axi4s_ch0_0_tuser;
   (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 intf_0_tx_axi4s_ch0_0 TVALID" *) input intf_0_tx_axi4s_ch0_0_tvalid;
@@ -128,7 +128,7 @@ module gt
   wire intf_0_qpll1outclk_out_0;
   wire intf_0_qpll1outrefclk_out_0;
   wire intf_0_rx_axi4s_aclk_0;
-  wire [39:0]intf_0_rx_axi4s_ch0_0_tdata;
+  wire [19:0]intf_0_rx_axi4s_ch0_0_tdata;
   wire intf_0_rx_axi4s_ch0_0_tready;
   wire [31:0]intf_0_rx_axi4s_ch0_0_tuser;
   wire intf_0_rx_axi4s_ch0_0_tvalid;
@@ -147,7 +147,7 @@ module gt
   wire intf_0_stat_sb_tx_0_tready;
   wire intf_0_stat_sb_tx_0_tvalid;
   wire intf_0_tx_axi4s_aclk_0;
-  wire [39:0]intf_0_tx_axi4s_ch0_0_tdata;
+  wire [19:0]intf_0_tx_axi4s_ch0_0_tdata;
   wire intf_0_tx_axi4s_ch0_0_tready;
   wire [31:0]intf_0_tx_axi4s_ch0_0_tuser;
   wire intf_0_tx_axi4s_ch0_0_tvalid;

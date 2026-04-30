@@ -1,0 +1,194 @@
+/*
+
+AMD Vivado v2025.2 (64-bit) [Major: 2025, Minor: 2]
+SW Build: 6299465 on Fri Nov 14 12:34:56 MST 2025
+IP Build: 6300035 on Fri Nov 14 10:48:45 MST 2025
+IP Build: 6300035 on Fri Nov 14 10:48:45 MST 2025
+
+Process ID (PID): 90775
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Thu Apr 30 12:35:21 CEST 2026
+Time zone: 	Central European Standard Time (Europe/Madrid)
+
+OS: Ubuntu
+OS Version: 6.17.0-22-generic
+OS Architecture: amd64
+Available processors (cores): 14
+LSB Release Description: Ubuntu 24.04.4 LTS
+
+Display: 0
+Screen size: 1920x1080
+Local screen bounds: x = 1920, y = 0, width = 1920, height = 1080
+Screen resolution (DPI): 100
+Available screens: 2
+Default font: family=Dialog,name=Dialog,style=plain,size=12
+Scale size: 12
+OS font scaling: 100%
+Anti-Alias Enabled: false
+
+Java version: 	21.0.5 64-bit
+
+Java home: 	/opt/fpga/amd/2025.2/tps/lnx64/jre21.0.5_11
+Java executable: 	/opt/fpga/amd/2025.2/tps/lnx64/jre21.0.5_11/bin/java
+Java arguments: 	[-Dsun.java2d.pmoffscreen=false, -Dhttps.protocols=TLSv1,TLSv1.1,TLSv1.2, -Dsun.java2d.xrender=false, -Dsun.java2d.uiScale.enabled=false, -Dswing.aatext=true, -XX:-UsePerfData, -Djdk.map.althashing.threshold=512, -XX:StringTableSize=4072, -XX:+UseStringDeduplication, -XX:MaxGCPauseMillis=200, -XX:ParallelGCThreads=4, -XX:+ParallelRefProcEnabled, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.desktop/sun.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/java.awt.event=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.base/java.nio=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.table=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.desktop/sun.awt.shell=ALL-UNNAMED, --add-exports=java.base/sun.security.action=ALL-UNNAMED, --add-exports=java.desktop/sun.font=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, -XX:NewSize=80m, -XX:MaxNewSize=80m, -Xms812m, -Xmx6144m, -Xss10m, -Xrs]
+Java initial memory (-Xms): 	812 MB
+Java maximum memory (-Xmx):	 6 GB
+
+User name: 	usuario
+User home directory: /home/usuario
+User working directory: /home/usuario/Escritorio/Project/AURORA/sdi-gt
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /opt/fpga/amd/2025.2
+HDI_APPROOT: /opt/fpga/amd/2025.2/Vivado
+RDI_DATADIR: /home/usuario/Escritorio/Project/AURORA/sdi-gt/:/opt/fpga/amd/2025.2/data
+RDI_BINDIR: /opt/fpga/amd/2025.2/Vivado/bin
+
+Vivado preferences file: /home/usuario/.Xilinx/Vivado/2025.2/vivado.xml
+Vivado preferences directory: /home/usuario/.Xilinx/Vivado/2025.2/
+Vivado layouts directory: /home/usuario/.Xilinx/Vivado/2025.2/data/layouts
+PlanAhead jar file: 	/opt/fpga/amd/2025.2/Vivado/lib/classes/planAhead.jar
+Vivado log file: 	/home/usuario/Escritorio/Project/AURORA/sdi-gt/vivado.log
+Vivado journal file: 	/home/usuario/Escritorio/Project/AURORA/sdi-gt/vivado.jou
+Engine tmp dir: 	./.Xil/Vivado-90775-ES-6Q8NNH4-UB
+Non-Default Parameters:	[]
+
+Xilinx & AMD Environment Variables
+--------------------------------------------------------------------------------------------
+GNOME_SHELL_SESSION_MODE: ubuntu
+RDI_APPROOT: /opt/fpga/amd/2025.2/Vivado
+RDI_BASEROOT: /opt/fpga/amd/2025.2
+RDI_BINROOT: /opt/fpga/amd/2025.2/Vivado/bin
+RDI_BUILD: yes
+RDI_DATADIR: :/opt/fpga/amd/2025.2/data
+RDI_INSTALLROOT: /opt/fpga/amd
+RDI_INSTALLVER: Vivado
+RDI_JAVA_PLATFORM: 
+RDI_JAVA_VERSION: 21.0.5_11
+RDI_LIBDIR: /opt/fpga/amd/2025.2/Vivado/lib/lnx64.o/Ubuntu/24:/opt/fpga/amd/2025.2/Vivado/lib/lnx64.o/Ubuntu:/opt/fpga/amd/2025.2/Vivado/lib/lnx64.o
+RDI_OPT_EXT: .o
+RDI_PATCHROOT: 
+RDI_PLATFORM: lnx64
+RDI_PREPEND_PATH: /opt/fpga/amd/2025.2/Vitis/bin:/opt/fpga/amd/2025.2/Vivado/ids_lite/ISE/bin/lin64
+RDI_PROG: /opt/fpga/amd/2025.2/Vivado/bin/unwrapped/lnx64.o/vivado
+RDI_SESSION_INFO: /home/usuario/Escritorio/Project/AURORA/sdi-gt:ES-6Q8NNH4-UB_1777545310_90685
+RDI_SHARED_DATA: 
+RDI_TPS_ROOT: /opt/fpga/amd/2025.2/Vivado/tps/lnx64
+RDI_USE_JDK21: True
+SHELL: /bin/bash
+XILINX: /opt/fpga/amd/2025.2/Vivado/ids_lite/ISE
+XILINX_DSP: /opt/fpga/amd/2025.2/Vivado/ids_lite/ISE
+XILINX_HLS: /opt/fpga/amd/2025.2/Vitis
+XILINX_PLANAHEAD: /opt/fpga/amd/2025.2/Vivado
+XILINX_SDK: /opt/fpga/amd/2025.2/Vitis
+XILINX_VITIS: /opt/fpga/amd/2025.2/Vitis
+XILINX_VIVADO: /opt/fpga/amd/2025.2/Vivado
+
+
+GUI allocated memory:	812 MB
+GUI max memory:		6,144 MB
+Engine allocated memory: 2,026 MB
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// TclEventType: PROJECT_OPEN_DIALOG
+// Tcl Message: start_gui 
+// TclEventType: PROJECT_OPEN_DIALOG
+// [GUI Memory]: 87 MB (+89116kb) [00:00:05]
+// [Engine Memory]: 1,886 MB (+1826245kb) [00:00:05]
+// Opening Vivado Project: sdi-gt.xpr. Version: Vivado v2025.2 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: FLOW_ADDED
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_CURRENT
+// TclEventType: MSGMGR_REFRESH_MSG
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 126 MB (+36225kb) [00:00:06]
+// [Engine Memory]: 2,005 MB (+25819kb) [00:00:06]
+// WARNING: HEventQueue.dispatchEvent() is taking  1682 ms.
+// Tcl Message: open_project sdi-gt.xpr 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/fpga/amd/2025.2/data/ip'. 
+// Project name: sdi-gt; location: /home/usuario/Escritorio/Project/AURORA/sdi-gt; part: xcku15p-ffve1517-2-i
+dismissDialog("Open Project"); // bk (Open Project Progress)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,037 MB. GUI used memory: 77 MB. Current time: 4/30/26, 12:35:22 PM CEST
+// TclEventType: DG_GRAPH_GENERATED
+// Tcl Message: update_compile_order -fileset sources_1 
+// [GUI Memory]: 147 MB (+15163kb) [00:00:12]
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, gt_wrapper (gt_wrapper.v)]", 1); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, gt_wrapper (gt_wrapper.v), gt_i : gt (gt.bd), gt (gt.v)]", 3, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, gt_wrapper (gt_wrapper.v), gt_i : gt (gt.bd), gt (gt.v)]", 3, true, false, false, false, false, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Double Click - Node
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, gt_wrapper (gt_wrapper.v), gt_i : gt (gt.bd), gt (gt.v)]", 3); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, gt_wrapper (gt_wrapper.v), gt_i : gt (gt.bd), gt (gt.v), uhdsdi_gt_0 : gt_uhdsdi_gt_0_0 (gt_uhdsdi_gt_0_0.xci)]", 4, false); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, gt_wrapper (gt_wrapper.v), gt_i : gt (gt.bd), gt (gt.v), uhdsdi_gt_0 : gt_uhdsdi_gt_0_0 (gt_uhdsdi_gt_0_0.xci)]", 4, false, false, false, false, false, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Double Click
+// Run Command: PAResourceCommand.PACommandNames_RECUSTOMIZE_CORE
+// HOptionPane Warning: ''gt_uhdsdi_gt_0_0.xci' IP is part of a block design. Please open the block design 'gt.bd' and customize the IP. (Re-customize IP)'
+selectButton("OptionPane.button", "OK", "Re-customize IP"); // JButton (OptionPane.button)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, IP Integrator, Open Block Design]", 7, false); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+// Run Command: PAResourceCommand.PACommandNames_OPEN_BLOCK_DESIGN
+// TclEventType: LOAD_FEATURE
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_CHANGE_CURRENT_DIAGRAM
+// TclEventType: LOAD_FEATURE
+// TclEventType: RSB_LOCK_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_OPEN_DIAGRAM
+// Tcl Message: open_bd_design {/home/usuario/Escritorio/Project/AURORA/sdi-gt/sdi-gt.srcs/sources_1/bd/gt/gt.bd} 
+// Tcl Message: Reading block design file </home/usuario/Escritorio/Project/AURORA/sdi-gt/sdi-gt.srcs/sources_1/bd/gt/gt.bd>... Adding component instance block -- xilinx.com:ip:uhdsdi_gt:2.2 - uhdsdi_gt_0 Successfully read diagram <gt> from block design file </home/usuario/Escritorio/Project/AURORA/sdi-gt/sdi-gt.srcs/sources_1/bd/gt/gt.bd> 
+// TclEventType: RSB_OPEN_DIAGRAM
+// [Engine Memory]: 2,129 MB (+24862kb) [00:00:24]
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+runTclCommand (PAResourceOtoP.PAViews_SYSTEM, "unselect_objects"); // gb (PAResourceOtoP.PAViews_SYSTEM, PlanAheadTabSystem)
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // x (PAResourceOtoP.PAViews_PROJECT_SUMMARY, PlanAheadTabProject Summary)
+dismissDialog("Open Block Design"); // bk (Open Block Design Progress)
+runTclCommand (PAResourceOtoP.PAViews_SYSTEM, "select_objects [get_bd_cells /uhdsdi_gt_0]"); // gb (PAResourceOtoP.PAViews_SYSTEM, PlanAheadTabSystem)
+runTclCommand (PAResourceOtoP.PAViews_SYSTEM, "select_objects [get_bd_cells /uhdsdi_gt_0]"); // gb (PAResourceOtoP.PAViews_SYSTEM, PlanAheadTabSystem)
+runCommand("customize_rsb_block");
+// Run Command: PAResourceCommand.PACommandNames_CUSTOMIZE_RSB_BLOC
+// [GUI Memory]: 156 MB (+1407kb) [00:00:26]
+dismissDialog("Re-customize IP"); // m (dialog0)
+selectTab((HResource) null, (HResource) null, "Sources", 0); // ab
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, gt_wrapper (gt_wrapper.v), gt_i : gt (gt.bd), gt (gt.v)]", 3, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, gt_wrapper (gt_wrapper.v), gt_i : gt (gt.bd), gt (gt.v)]", 3, true, false, false, false, false, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Double Click - Node
+selectCodeEditor("gt.v", 146, 282); // I (gt.v)
+selectCodeEditor("gt.v", 146, 282, false, false, false, false, true); // I (gt.v) - Double Click
+typeControlKey((HResource) null, "gt.v", 'c'); // I (gt.v)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,155 MB. GUI used memory: 86 MB. Current time: 4/30/26, 12:35:52 PM CEST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,155 MB. GUI used memory: 86 MB. Current time: 4/30/26, 12:35:54 PM CEST
+// Elapsed time: 12 seconds
+setText(RDIResource.HCodeEditor_SEARCH_TEXT_COMBO_BOX, "19", true); // d.c (RDIResource.HCodeEditor_SEARCH_TEXT_COMBO_BOX)
+setText(RDIResource.HCodeEditor_SEARCH_TEXT_COMBO_BOX, "19"); // d.c (RDIResource.HCodeEditor_SEARCH_TEXT_COMBO_BOX)
+// Elapsed time: 11 seconds
+closeMainWindow("sdi-gt - [/home/usuario/Escritorio/Project/AURORA/sdi-gt/sdi-gt.xpr] - Vivado 2025.2"); // N (MainFrame)
+// Run Command: PAResourceCommand.PACommandNames_EXIT
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel", "Exit Vivado"); // f (RDIResource.BaseDialog_CANCEL)
+dismissDialog("Exit Vivado"); // x (dialog1)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,155 MB. GUI used memory: 86 MB. Current time: 4/30/26, 12:36:34 PM CEST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,155 MB. GUI used memory: 88 MB. Current time: 4/30/26, 12:37:14 PM CEST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,155 MB. GUI used memory: 86 MB. Current time: 4/30/26, 12:37:54 PM CEST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,155 MB. GUI used memory: 86 MB. Current time: 4/30/26, 12:38:34 PM CEST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,155 MB. GUI used memory: 86 MB. Current time: 4/30/26, 12:39:14 PM CEST
