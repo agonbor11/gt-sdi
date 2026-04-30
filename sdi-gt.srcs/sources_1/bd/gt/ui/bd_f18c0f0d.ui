@@ -1,0 +1,83 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.691771",
+   "Default View_TopLeft":"-695,-317",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 TLS
+#  -string -flagsOSRD
+preplace port intf_0_ctrl_sb_rx_0 -pg 1 -lvl 0 -x -200 -y -100 -defaultsOSRD
+preplace port intf_0_ctrl_sb_tx_0 -pg 1 -lvl 0 -x -200 -y -190 -defaultsOSRD
+preplace port intf_0_rx_axi4s_ch0_0 -pg 1 -lvl 2 -x 490 -y -20 -defaultsOSRD
+preplace port intf_0_stat_sb_rx_0 -pg 1 -lvl 2 -x 490 -y 10 -defaultsOSRD
+preplace port intf_0_stat_sb_tx_0 -pg 1 -lvl 2 -x 490 -y -50 -defaultsOSRD
+preplace port intf_0_tx_axi4s_ch0_0 -pg 1 -lvl 0 -x -200 -y -160 -defaultsOSRD
+preplace port port-id_drpclk_in_0 -pg 1 -lvl 0 -x -200 -y -280 -defaultsOSRD
+preplace port port-id_drprst_in_0 -pg 1 -lvl 0 -x -200 -y -250 -defaultsOSRD
+preplace port port-id_intf_0_qpll0_refclk_in_0 -pg 1 -lvl 0 -x -200 -y -220 -defaultsOSRD
+preplace port port-id_intf_0_qpll0outclk_out_0 -pg 1 -lvl 2 -x 490 -y 40 -defaultsOSRD
+preplace port port-id_intf_0_qpll0outrefclk_out_0 -pg 1 -lvl 2 -x 490 -y -80 -defaultsOSRD
+preplace port port-id_intf_0_qpll1_refclk_in_0 -pg 1 -lvl 0 -x -200 -y -130 -defaultsOSRD
+preplace port port-id_intf_0_qpll1outclk_out_0 -pg 1 -lvl 2 -x 490 -y 70 -defaultsOSRD
+preplace port port-id_intf_0_qpll1outrefclk_out_0 -pg 1 -lvl 2 -x 490 -y 100 -defaultsOSRD
+preplace port port-id_intf_0_rx_axi4s_aclk_0 -pg 1 -lvl 0 -x -200 -y 80 -defaultsOSRD
+preplace port port-id_intf_0_rx_axi4s_rst_0 -pg 1 -lvl 0 -x -200 -y 110 -defaultsOSRD
+preplace port port-id_intf_0_rxn_0 -pg 1 -lvl 0 -x -200 -y 200 -defaultsOSRD
+preplace port port-id_intf_0_rxoutclk_0 -pg 1 -lvl 2 -x 490 -y 250 -defaultsOSRD
+preplace port port-id_intf_0_rxp_0 -pg 1 -lvl 0 -x -200 -y 290 -defaultsOSRD
+preplace port port-id_intf_0_sb_rx_clk_0 -pg 1 -lvl 0 -x -200 -y 140 -defaultsOSRD
+preplace port port-id_intf_0_sb_rx_rst_0 -pg 1 -lvl 0 -x -200 -y 170 -defaultsOSRD
+preplace port port-id_intf_0_sb_tx_clk_0 -pg 1 -lvl 0 -x -200 -y 20 -defaultsOSRD
+preplace port port-id_intf_0_sb_tx_rst_0 -pg 1 -lvl 0 -x -200 -y 50 -defaultsOSRD
+preplace port port-id_intf_0_tx_axi4s_aclk_0 -pg 1 -lvl 0 -x -200 -y -70 -defaultsOSRD
+preplace port port-id_intf_0_tx_axi4s_rst_0 -pg 1 -lvl 0 -x -200 -y -10 -defaultsOSRD
+preplace port port-id_intf_0_txn_0 -pg 1 -lvl 2 -x 490 -y 220 -defaultsOSRD
+preplace port port-id_intf_0_txoutclk_0 -pg 1 -lvl 2 -x 490 -y 160 -defaultsOSRD
+preplace port port-id_intf_0_txp_0 -pg 1 -lvl 2 -x 490 -y 190 -defaultsOSRD
+preplace portBus cmp_gt_ctrl_0 -pg 1 -lvl 0 -x -200 -y -40 -defaultsOSRD
+preplace portBus cmp_gt_sts_0 -pg 1 -lvl 2 -x 490 -y 130 -defaultsOSRD
+preplace portBus intf_0_txdiffctrl_in_0 -pg 1 -lvl 0 -x -200 -y 380 -defaultsOSRD
+preplace portBus intf_0_txpcsreset_in_0 -pg 1 -lvl 0 -x -200 -y 260 -defaultsOSRD
+preplace portBus intf_0_txpmareset_in_0 -pg 1 -lvl 0 -x -200 -y 230 -defaultsOSRD
+preplace portBus intf_0_txpostcursor_in_0 -pg 1 -lvl 0 -x -200 -y 320 -defaultsOSRD
+preplace portBus intf_0_txprecursor_in_0 -pg 1 -lvl 0 -x -200 -y 350 -defaultsOSRD
+preplace inst uhdsdi_gt_0 -pg 1 -lvl 1 -x 200 -y 60 -defaultsOSRD
+preplace netloc cmp_gt_ctrl_0_1 1 0 1 -170J -40n
+preplace netloc uhdsdi_gt_0_cmp_gt_sts 1 1 1 440J 90n
+preplace netloc drpclk_in_0_1 1 0 1 -110J -280n
+preplace netloc drprst_in_0_1 1 0 1 -120J -250n
+preplace netloc intf_0_qpll0_refclk_in_0_1 1 0 1 -140J -220n
+preplace netloc uhdsdi_gt_0_intf_0_qpll0outclk_out 1 1 1 450J 10n
+preplace netloc uhdsdi_gt_0_intf_0_qpll0outrefclk_out 1 1 1 440J -80n
+preplace netloc intf_0_qpll1_refclk_in_0_1 1 0 1 -150J -130n
+preplace netloc uhdsdi_gt_0_intf_0_qpll1outclk_out 1 1 1 460J 50n
+preplace netloc uhdsdi_gt_0_intf_0_qpll1outrefclk_out 1 1 1 450J 70n
+preplace netloc intf_0_rx_axi4s_aclk_0_1 1 0 1 NJ 80
+preplace netloc intf_0_rx_axi4s_rst_0_1 1 0 1 -180J 100n
+preplace netloc intf_0_rxn_0_1 1 0 1 -180J 180n
+preplace netloc uhdsdi_gt_0_intf_0_rxoutclk 1 1 1 400J 170n
+preplace netloc intf_0_rxp_0_1 1 0 1 -160J 160n
+preplace netloc intf_0_sb_rx_clk_0_1 1 0 1 -180J 120n
+preplace netloc intf_0_sb_rx_rst_0_1 1 0 1 -170J 140n
+preplace netloc intf_0_sb_tx_clk_0_1 1 0 1 -180J 20n
+preplace netloc intf_0_sb_tx_rst_0_1 1 0 1 -110J 50n
+preplace netloc intf_0_tx_axi4s_aclk_0_1 1 0 1 -160J -70n
+preplace netloc intf_0_tx_axi4s_rst_0_1 1 0 1 -170J -10n
+preplace netloc intf_0_txdiffctrl_in_0_1 1 0 1 -120J 240n
+preplace netloc uhdsdi_gt_0_intf_0_txn 1 1 1 410J 150n
+preplace netloc uhdsdi_gt_0_intf_0_txoutclk 1 1 1 430J 110n
+preplace netloc uhdsdi_gt_0_intf_0_txp 1 1 1 420J 130n
+preplace netloc intf_0_txpcsreset_in_0_1 1 0 1 -140J 220n
+preplace netloc intf_0_txpmareset_in_0_1 1 0 1 -150J 200n
+preplace netloc intf_0_txpostcursor_in_0_1 1 0 1 -130J 260n
+preplace netloc intf_0_txprecursor_in_0_1 1 0 1 -110J 280n
+preplace netloc intf_0_ctrl_sb_rx_0_1 1 0 1 -160J -120n
+preplace netloc intf_0_ctrl_sb_tx_0_1 1 0 1 -130J -190n
+preplace netloc uhdsdi_gt_0_intf_0_rx_axi4s_ch0 1 1 1 460J -30n
+preplace netloc uhdsdi_gt_0_intf_0_stat_sb_rx 1 1 1 460J -10n
+preplace netloc uhdsdi_gt_0_intf_0_stat_sb_tx 1 1 1 NJ -50
+preplace netloc intf_0_tx_axi4s_ch0_0_1 1 0 1 NJ -160
+levelinfo -pg 1 -200 200 490
+pagesize -pg 1 -db -bbox -sgen -450 -370 720 560
+"
+}
+
